@@ -1,0 +1,1 @@
+function e(e){let t=document.getElementById(e);if(!t||!t.textContent)return null;try{return JSON.parse(t.textContent)}catch{return null}}export{e as t};

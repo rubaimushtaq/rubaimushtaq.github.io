@@ -1,0 +1,1 @@
+import{r as e}from"./a11y.CUk7kGWr.js";var t=Array.from(document.querySelectorAll(`[data-toc-link]`)).map(e=>e.getAttribute(`data-section`)).filter(e=>!!e);t.length>0&&e({sectionIds:t,linkSelector:`[data-toc-link]`,linkAttr:`data-section`,activeClass:`is-active`});

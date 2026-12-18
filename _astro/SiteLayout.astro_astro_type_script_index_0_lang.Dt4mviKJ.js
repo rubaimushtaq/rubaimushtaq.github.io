@@ -1,0 +1,1 @@
+import{n as e,t}from"./a11y.CUk7kGWr.js";t({closeLabel:`Close expanded figure`}),document.querySelectorAll(`[data-filter-group]`).forEach(t=>{e(t)});

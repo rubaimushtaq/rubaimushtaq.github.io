@@ -1,0 +1,25 @@
+Batch,Label,Organism,Exposure Time (s),Replicate A,Replicate B,Average Colony Number
+batch2,Batch 2,E. coli OP50,0,10,12,11
+batch2,Batch 2,E. coli OP50,2,36,34,35
+batch2,Batch 2,E. coli OP50,5,66,69,67.5
+batch2,Batch 2,E. coli OP50,10,47,43,45
+batch4,Batch 4,P. aeruginosa PA14,0,316,264,290
+batch4,Batch 4,P. aeruginosa PA14,2,196,197.5,196.75
+batch4,Batch 4,P. aeruginosa PA14,5,216,168,192
+batch4,Batch 4,P. aeruginosa PA14,10,108,140,124
+batch1_ec,Across Batches E. coli,E. coli OP50,0,,,6.67
+batch1_ec,Across Batches E. coli,E. coli OP50,2,,,23.17
+batch1_ec,Across Batches E. coli,E. coli OP50,5,,,49.78
+batch1_ec,Across Batches E. coli,E. coli OP50,10,,,32.67
+batch1_pa,Across Batches PA14,P. aeruginosa PA14,0,,,212.5
+batch1_pa,Across Batches PA14,P. aeruginosa PA14,2,,,187
+batch1_pa,Across Batches PA14,P. aeruginosa PA14,5,,,226.5
+batch1_pa,Across Batches PA14,P. aeruginosa PA14,10,,,157
+ecoli,Combined E. coli,E. coli OP50,0,,,206.4
+ecoli,Combined E. coli,E. coli OP50,2,,,218.3055556
+ecoli,Combined E. coli,E. coli OP50,5,,,126.0555556
+ecoli,Combined E. coli,E. coli OP50,10,,,160.5
+pa14,Combined PA14,P. aeruginosa PA14,0,,,152.5
+pa14,Combined PA14,P. aeruginosa PA14,2,,,145
+pa14,Combined PA14,P. aeruginosa PA14,5,,,135.9
+pa14,Combined PA14,P. aeruginosa PA14,10,,,99.8

@@ -1,0 +1,13 @@
+Fly ID,Treatment,Thorax Length (mm),Head Width (mm)
+C01,Control,0.397,0.330
+C02,Control,0.453,0.349
+C03,Control,0.462,0.394
+C04,Control,0.387,0.343
+C05,Control,0.376,0.372
+C06,Control,0.332,0.300
+S01,Selected,0.373,0.318
+S02,Selected,0.305,0.286
+S03,Selected,0.433,0.311
+S04,Selected,0.374,0.279
+S05,Selected,0.322,0.282
+S06,Selected,0.410,0.320
